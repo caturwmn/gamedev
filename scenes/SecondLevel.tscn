@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ml0md1hol1cm"]
+
+[ext_resource type="PackedScene" uid="uid://cdoksexcakmop" path="res://scenes/MainLevel.tscn" id="1_2gj4f"]
+[ext_resource type="Script" uid="uid://x2rdmjyr1ttw" path="res://scenes/ObjectiveArea.gd" id="2_emdtu"]
+
+[node name="MainLevel" unique_id=832108525 instance=ExtResource("1_2gj4f")]
+
+[node name="ObjectiveArea" parent="." index="0" unique_id=779178061]
+script = ExtResource("2_emdtu")
+
+[node name="ShipPlatform" parent="." index="2" unique_id=906639291]
+position = Vector2(1159, -681)
+scale = Vector2(-1.8240286, 2.0451221)

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cyr6eqs8afv5s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hrhwg"]
+size = Vector2(239, 77)
+
+[node name="LongShip_tscn" type="CharacterBody2D" unique_id=866187726]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=520489205]
+position = Vector2(33.974606, 62.47901)
+rotation = 3.1415925
+scale = Vector2(195.00896, -5.618951)
+color = Color(0.0049405433, 0.011520738, 0.0093103545, 1)
+antialiased = true
+polygon = PackedVector2Array(0.18015909, 6.274544, 0.09007954, 3.137272, -0.09007957, 3.137272, -0.09007957, 0, 0.09007954, 0, 0.18015909, -3.137272, 0.09007955, -6.274544, -0.09007957, -3.137272, -0.09007955, -3.137272, -0.24839073, -1.4266376, -0.46266562, -3.0426064, -0.7405104, -1.4421568, -0.99087507, 0, -0.54047734, 3.137272, -0.18015912, 3.137272, -0.27023867, 3.137272)
+
+[node name="Polygon2D" type="Polygon2D" parent="Polygon2D" unique_id=517971243]
+polygon = PackedVector2Array(0, 0, -0.05356872, 0, -0.05356872, 0, -0.10713744, 0, -0.10713744, 3.2319374, -0.10713744, 3.2319374, 0.16070616, 3.2319374, 0.16070616, 3.2319374, 0.21427488, 1.6159687, 0.16070616, 0)
+
+[node name="Polygon2D2" type="Polygon2D" parent="Polygon2D" unique_id=283023781]
+polygon = PackedVector2Array(-0.4821185, -1.6159687, -0.6963934, -1.6159687, -0.4821185, -3.2319374, -0.42854977, -3.2319374, -0.42854977, -3.2319374)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=462160035]
+position = Vector2(109.5, 64.5)
+shape = SubResource("RectangleShape2D_hrhwg")

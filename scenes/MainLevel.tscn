@@ -1,33 +1,38 @@
 [gd_scene format=3 uid="uid://cdoksexcakmop"]
 
-[ext_resource type="PackedScene" uid="uid://y5a4e3ajuy2r" path="res://scenes/StonePlatform.tscn" id="1"]
-[ext_resource type="PackedScene" uid="uid://datfp8kxjrjg" path="res://scenes/BlueShip.tscn" id="2"]
-[ext_resource type="Script" uid="uid://bsuv2svmaqypq" path="res://scenes/PlatformBlue.gd" id="3"]
-[ext_resource type="Script" uid="uid://x2rdmjyr1ttw" path="res://scenes/ObjectiveArea.gd" id="4"]
+[ext_resource type="Script" uid="uid://cd7lsoonrguf4" path="res://scenes/Transition.gd" id="1_ykko5"]
+[ext_resource type="Texture2D" uid="uid://bnub1epo00pg3" path="res://assets/istockphoto-1414943618-612x612.jpg" id="2_ykko5"]
+[ext_resource type="PackedScene" uid="uid://cyr6eqs8afv5s" path="res://scenes/LongShip.tscn" id="3_yxyfn"]
+[ext_resource type="Script" uid="uid://d2umtjn7y46ps" path="res://scenes/ShipPhysics.gd" id="4_xum0q"]
+[ext_resource type="PackedScene" uid="uid://ddnyipppf3int" path="res://scenes/ShipPlatform.tscn" id="5_huru0"]
 
 [sub_resource type="RectangleShape2D" id="1"]
 size = Vector2(138.75, 79)
 
 [node name="MainLevel" type="Node" unique_id=832108525]
-
-[node name="PlatformBlue" type="Node2D" parent="." unique_id=1028510209]
-position = Vector2(35, 565)
-script = ExtResource("3")
-
-[node name="StonePlatform" parent="PlatformBlue" unique_id=964098601 instance=ExtResource("1")]
-
-[node name="StonePlatform2" parent="PlatformBlue" unique_id=1594265889 instance=ExtResource("1")]
-position = Vector2(70, 0)
-
-[node name="BlueShip" parent="." unique_id=150247224 instance=ExtResource("2")]
-position = Vector2(72.7009, 421.901)
-lock_rotation = true
+physics_interpolation_mode = 1
 
 [node name="ObjectiveArea" type="Area2D" parent="." unique_id=779178061]
-script = ExtResource("4")
+position = Vector2(1004, 453)
+scale = Vector2(-0.74352986, -7.7696424)
+script = ExtResource("1_ykko5")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ObjectiveArea" unique_id=670694693]
-position = Vector2(70.625, 40)
+position = Vector2(-133.1487, 16.731785)
 shape = SubResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1872253059]
+z_index = -2
+position = Vector2(782, 272)
+scale = Vector2(2.5964053, 3.3590307)
+texture = ExtResource("2_ykko5")
+
+[node name="ShipPlatform" parent="." unique_id=906639291 instance=ExtResource("5_huru0")]
+position = Vector2(-1, -664)
+scale = Vector2(2.4004412, 2.0352323)
+
+[node name="LongShip" parent="." unique_id=563711513 instance=ExtResource("3_yxyfn")]
+position = Vector2(9, 459)
+script = ExtResource("4_xum0q")
 
 [connection signal="body_entered" from="ObjectiveArea" to="ObjectiveArea" method="_on_ObjectiveArea_body_entered"]

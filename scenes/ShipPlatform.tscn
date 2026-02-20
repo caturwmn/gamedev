@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ddnyipppf3int"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_epflc"]
+size = Vector2(203, 45)
+
+[node name="ShipPlatform" type="StaticBody2D" unique_id=943148457]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=2001075024]
+position = Vector2(0, 605)
+color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+polygon = PackedVector2Array(-1, 0, 127, 0, 134, 5, 127, 12, 112, 12, 92, 36, 84, 46, 74, 46, 103, 12, 72, 13, 89, 27, 84, 35, 59, 14, 0, 14)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1542653286]
+position = Vector2(77.5, 627.5)
+shape = SubResource("RectangleShape2D_epflc")

@@ -1,2 +1,8 @@
 res://default_env.tres
+res://scenes/LongShip.tscn
+res://scenes/ShipPlatform.tscn
+res://scenes/SecondLevel.tscn
+res://scenes/ShipPhysics.gd
 res://scenes/MainLevel.tscn
+res://scenes/ObjectiveArea.gd
+res://scenes/Transition.gd
